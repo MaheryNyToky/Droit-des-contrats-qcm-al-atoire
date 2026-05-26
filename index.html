@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Révisions Droit - QCM & Questions Ouvertes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="quiz-header">
+            <h1>Révisions Droit</h1>
+            <div class="toolbar">
+                <span id="progress-indicator">Question 0 / 0</span>
+                <button id="btn-filter-errors" class="btn btn-secondary" title="Filtrer pour ne garder que les échecs ou non traités">
+                    Session Erreurs / Non répondus
+                </button>
+                <button id="btn-reset-global" class="btn btn-danger">Recommencer tout</button>
+            </div>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar-fill"></div>
+            </div>
+        </header>
+
+        <main class="quiz-main">
+            <section id="question-card" class="card">
+                </section>
+
+            <section id="score-screen" class="card hidden">
+                <h2>Session terminée !</h2>
+                <div class="score-display">
+                    <p id="score-text">Votre score : 0 / 0</p>
+                    <p id="score-percentage">0%</p>
+                </div>
+                <div class="debrief-options">
+                    <button id="btn-retry-errors-same" class="btn btn-primary">
+                        Recommencer les erreurs (Même ordre)
+                    </button>
+                    <button id="btn-retry-errors-new" class="btn btn-primary">
+                        Recommencer les erreurs (Nouvel ordre)
+                    </button>
+                    <button id="btn-restart-all" class="btn btn-secondary">
+                        Recommencer tout (Nouveau mélange global)
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
